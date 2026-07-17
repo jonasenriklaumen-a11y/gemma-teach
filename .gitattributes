@@ -1,0 +1,2 @@
+# install.sh muss unter Linux LF behalten, sonst scheitert bash.
+*.sh text eol=lf
